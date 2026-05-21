@@ -3,28 +3,28 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 100;
 	objects = {
 
 /* Begin PBXFileReference section */
-		26D986932FAD675000545216 /* Counter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Counter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		26202A7E2FAD2B99005CE56D /* Counter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Counter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		26D986A52FAD675000545216 /* Exceptions for "Counter" folder in "Counter" target */ = {
+		26202A902FAD2B9A005CE56D /* Exceptions for "Counter" folder in "Counter" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 26D986922FAD675000545216 /* Counter */;
+			target = 26202A7D2FAD2B99005CE56D /* Counter */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		26D986952FAD675000545216 /* Counter */ = {
+		26202A802FAD2B99005CE56D /* Counter */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				26D986A52FAD675000545216 /* Exceptions for "Counter" folder in "Counter" target */,
+				26202A902FAD2B9A005CE56D /* Exceptions for "Counter" folder in "Counter" target */,
 			);
 			path = Counter;
 			sourceTree = "<group>";
@@ -32,28 +32,26 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		26D986902FAD675000545216 /* Frameworks */ = {
+		26202A7B2FAD2B99005CE56D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		26D9868A2FAD675000545216 = {
+		26202A752FAD2B99005CE56D = {
 			isa = PBXGroup;
 			children = (
-				26D986952FAD675000545216 /* Counter */,
-				26D986942FAD675000545216 /* Products */,
+				26202A802FAD2B99005CE56D /* Counter */,
+				26202A7F2FAD2B99005CE56D /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		26D986942FAD675000545216 /* Products */ = {
+		26202A7F2FAD2B99005CE56D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				26D986932FAD675000545216 /* Counter.app */,
+				26202A7E2FAD2B99005CE56D /* Counter.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,84 +59,76 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		26D986922FAD675000545216 /* Counter */ = {
+		26202A7D2FAD2B99005CE56D /* Counter */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 26D986A62FAD675000545216 /* Build configuration list for PBXNativeTarget "Counter" */;
+			buildConfigurationList = 26202A912FAD2B9A005CE56D /* Build configuration list for PBXNativeTarget "Counter" */;
 			buildPhases = (
-				26D9868F2FAD675000545216 /* Sources */,
-				26D986902FAD675000545216 /* Frameworks */,
-				26D986912FAD675000545216 /* Resources */,
+				26202A7A2FAD2B99005CE56D /* Sources */,
+				26202A7B2FAD2B99005CE56D /* Frameworks */,
+				26202A7C2FAD2B99005CE56D /* Resources */,
 			);
 			buildRules = (
 			);
-			dependencies = (
-			);
 			fileSystemSynchronizedGroups = (
-				26D986952FAD675000545216 /* Counter */,
+				26202A802FAD2B99005CE56D /* Counter */,
 			);
 			name = Counter;
-			packageProductDependencies = (
-			);
 			productName = Counter;
-			productReference = 26D986932FAD675000545216 /* Counter.app */;
+			productReference = 26202A7E2FAD2B99005CE56D /* Counter.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		26D9868B2FAD675000545216 /* Project object */ = {
+		26202A762FAD2B99005CE56D /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2640;
-				LastUpgradeCheck = 2640;
+				LastUpgradeCheck = 2650;
 				TargetAttributes = {
-					26D986922FAD675000545216 = {
+					26202A7D2FAD2B99005CE56D = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
 				};
 			};
-			buildConfigurationList = 26D9868E2FAD675000545216 /* Build configuration list for PBXProject "Counter" */;
+			buildConfigurationList = 26202A792FAD2B99005CE56D /* Build configuration list for PBXProject "Counter" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 26D9868A2FAD675000545216;
+			mainGroup = 26202A752FAD2B99005CE56D;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
-			productRefGroup = 26D986942FAD675000545216 /* Products */;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 26202A7F2FAD2B99005CE56D /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				26D986922FAD675000545216 /* Counter */,
+				26202A7D2FAD2B99005CE56D /* Counter */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		26D986912FAD675000545216 /* Resources */ = {
+		26202A7C2FAD2B99005CE56D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		26D9868F2FAD675000545216 /* Sources */ = {
+		26202A7A2FAD2B99005CE56D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		26D986A72FAD675000545216 /* Debug */ = {
+		26202A922FAD2B9A005CE56D /* Debug configuration for PBXNativeTarget "Counter" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -148,11 +138,13 @@
 				DEVELOPMENT_TEAM = 3JYWAAL942;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Counter/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = dvsmirnov.counter;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -161,16 +153,20 @@
 				PRODUCT_BUNDLE_IDENTIFIER = dvsmirnov.VocalListAI.Counter;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
-		26D986A82FAD675000545216 /* Release */ = {
+		26202A932FAD2B9A005CE56D /* Release configuration for PBXNativeTarget "Counter" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -180,11 +176,13 @@
 				DEVELOPMENT_TEAM = 3JYWAAL942;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Counter/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = dvsmirnov.counter;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -193,16 +191,20 @@
 				PRODUCT_BUNDLE_IDENTIFIER = dvsmirnov.VocalListAI.Counter;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
-		26D986A92FAD675000545216 /* Debug */ = {
+		26202A942FAD2B9A005CE56D /* Debug configuration for PBXProject "Counter" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -261,12 +263,13 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		26D986AA2FAD675000545216 /* Release */ = {
+		26202A952FAD2B9A005CE56D /* Release configuration for PBXProject "Counter" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -318,6 +321,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -326,25 +330,23 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		26D9868E2FAD675000545216 /* Build configuration list for PBXProject "Counter" */ = {
+		26202A792FAD2B99005CE56D /* Build configuration list for PBXProject "Counter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				26D986A92FAD675000545216 /* Debug */,
-				26D986AA2FAD675000545216 /* Release */,
+				26202A942FAD2B9A005CE56D /* Debug configuration for PBXProject "Counter" */,
+				26202A952FAD2B9A005CE56D /* Release configuration for PBXProject "Counter" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		26D986A62FAD675000545216 /* Build configuration list for PBXNativeTarget "Counter" */ = {
+		26202A912FAD2B9A005CE56D /* Build configuration list for PBXNativeTarget "Counter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				26D986A72FAD675000545216 /* Debug */,
-				26D986A82FAD675000545216 /* Release */,
+				26202A922FAD2B9A005CE56D /* Debug configuration for PBXNativeTarget "Counter" */,
+				26202A932FAD2B9A005CE56D /* Release configuration for PBXNativeTarget "Counter" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 26D9868B2FAD675000545216 /* Project object */;
+	rootObject = 26202A762FAD2B99005CE56D /* Project object */;
 }
