@@ -1,44 +1,89 @@
-
 import UIKit
 
 final class ViewController: UIViewController {
-    
-  
-    @IBOutlet weak var historyTextView: UITextView!
-    @IBOutlet weak var minusButton: UIButton!
-    @IBOutlet weak var resetButton: UIButton!
-    @IBOutlet weak var plusButton: UIButton!
-    @IBOutlet weak var tapCount: UILabel!
-    
-    private var count: Int = 0
-    private let timeFormatter = Date.FormatStyle.dateTime.day().month().year().hour().minute().second()
-   
-    
+
+    // MARK: - IBOutlets
+
+    @IBOutlet private weak var historyTextView: UITextView!
+    @IBOutlet private weak var minusButton: UIButton!
+    @IBOutlet private weak var resetButton: UIButton!
+    @IBOutlet private weak var plusButton: UIButton!
+    @IBOutlet private weak var counterLabel: UILabel!
+
+    // MARK: - Properties
+
+    private var counter = 0
+
+    private let dateFormatter = Date.FormatStyle.dateTime
+        .day()
+        .month()
+        .year()
+        .hour()
+        .minute()
+        .second()
+
+    // MARK: - Lifecycle
+
     override func viewDidLoad() {
         super.viewDidLoad()
-        tapCount.text = "Значение счётчика: \(count)"
+
+        setupUI()
+    }
+
+    // MARK: - IBActions
+
+    @IBAction private func tapPlus(_ sender: Any) {
+        counter += 1
+        
+        updateCounterLabel()
+        appendHistory(
+            "[\(Date().formatted(dateFormatter))]: значение изменено на +1\n"
+        )
+    }
+
+    @IBAction private func tapMinus(_ sender: Any) {
+        if counter > 0 {
+            counter -= 1
+            
+            updateCounterLabel()
+            appendHistory(
+                "[\(Date().formatted(dateFormatter))]: значение изменено на -1\n"
+            )
+        } else {
+            appendHistory(
+                "[\(Date().formatted(dateFormatter))]: ошибка, значение ниже 0\n"
+            )
+        }
+    }
+
+    @IBAction private func tapReset(_ sender: Any) {
+        counter = 0
+        
+        updateCounterLabel()
+        appendHistory(
+            "[\(Date().formatted(dateFormatter))]: значение сброшено\n"
+        )
+    }
+
+    // MARK: - Private Methods
+
+    private func setupUI() {
+        updateCounterLabel()
         historyTextView.text = "История изменений:\n"
     }
 
-    @IBAction func tapPlus(_ sender: Any) {
-        count += 1
-        tapCount.text = "Значение счётчика: \(count)"
-        historyTextView.text.append("[\(Date().formatted(timeFormatter))]: значение изменено на +1\n")
+    private func updateCounterLabel() {
+        counterLabel.text = "Значение счётчика: \(counter)"
     }
-  
-    @IBAction func tapMinus(_ sender: Any) {
-        if count > 0 {
-        count -= 1
-        tapCount.text = "Значение счётчика: \(count)"
-        historyTextView.text.append("[\(Date().formatted(timeFormatter))]: значение изменено на -1\n")
-        } else {
-        historyTextView.text.append("[\(Date().formatted(timeFormatter))]: ошибка, значение ниже 0\n")
-        }
-    }
-    
-    @IBAction func tapReset(_ sender: Any) {
-        count = 0
-        tapCount.text = "Значение счётчика: \(count)"
-        historyTextView.text.append("[\(Date().formatted(timeFormatter))]: значение сброшено\n")
+
+    private func appendHistory(_ text: String) {
+        historyTextView.text.append(text)
+
+        let range = NSRange(
+            location: historyTextView.text.count - 1,
+            length: 1
+        )
+
+        historyTextView.scrollRangeToVisible(range)
     }
 }
